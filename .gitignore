@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+.vercel/
+
+# Python vision service
+ml-service/.venv/
+ml-service/__pycache__/
+ml-service/.pytest_cache/
+*.pyc
+*.tsbuildinfo
